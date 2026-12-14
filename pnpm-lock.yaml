@@ -24,8 +24,8 @@ importers:
         specifier: ^11.0.1
         version: 11.0.1(semantic-release@26.0.1)
       '@teamhanko/hanko-elements':
-        specifier: ^3.2.0
-        version: 3.2.0
+        specifier: ^3.2.1
+        version: 3.2.1
       cpy-cli:
         specifier: ^7.0.0
         version: 7.0.0
@@ -318,11 +318,11 @@ packages:
     resolution: {integrity: sha512-tlqY9xq5ukxTUZBmoOp+m61cqwQD5pHJtFY3Mn8CA8ps6yghLH/Hw8UPdqg4OLmFW3IFlcXnQNmo/dh8HzXYIQ==}
     engines: {node: '>=18'}
 
-  '@teamhanko/hanko-elements@3.2.0':
-    resolution: {integrity: sha512-YzI7BZrk8D7HV6QEw1QusRSZTG79S+sWp6HLCaQ+23T3pCbairMuiISsNIvyZywqz30cpognwNeNCXgRgaQwSg==}
+  '@teamhanko/hanko-elements@3.2.1':
+    resolution: {integrity: sha512-CXF8aLou2qZ87nCgkgw6m61JjMHBT+G1jzUsUJkKi71icv/UzmyjMT9pANbmkM+bkrRyxFE0JP/Y9Yr9EqSqMg==}
 
-  '@teamhanko/hanko-frontend-sdk@3.2.0':
-    resolution: {integrity: sha512-I4rsFwXVFlH+kP/851O+RYK5WLoYLs14zbylQh/8ReSW/45OrbkdM6bh8YREkLNz10STKQOrx7l+BEJ6i0jjNA==}
+  '@teamhanko/hanko-frontend-sdk@3.2.1':
+    resolution: {integrity: sha512-TTDhMt5o7cNRRcL/tBYn2vc8gLuDxv/iX3LM2aR4P+e8S6IZWJXSB2aRWE0OBgScbDraC4l1pCH5ghvPAVCcWQ==}
 
   '@teamhanko/preact-custom-element@4.2.2':
     resolution: {integrity: sha512-3djCQr25IxQIgpidxD8J0fTQ7/hMuoa5Nmv7delQc6sX4kXgv9e/pE01cywpmGZLi69H1KUH4dmZ4cPPJQrsQQ==}
@@ -2019,17 +2019,17 @@ snapshots:
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
-  '@teamhanko/hanko-elements@3.2.0':
+  '@teamhanko/hanko-elements@3.2.1':
     dependencies:
       '@denysvuika/preact-translate': 0.6.0(preact@10.29.8)
-      '@teamhanko/hanko-frontend-sdk': 3.2.0
+      '@teamhanko/hanko-frontend-sdk': 3.2.1
       '@teamhanko/preact-custom-element': 4.2.2(preact@10.29.8)
       classnames: 2.5.1
       preact: 10.29.8
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@teamhanko/hanko-frontend-sdk@3.2.0':
+  '@teamhanko/hanko-frontend-sdk@3.2.1':
     dependencies:
       '@types/js-cookie': 3.0.6
 
